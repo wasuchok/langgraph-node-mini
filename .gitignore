@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Logs
+npm-debug.log*
+Yarn-debug.log*
+pnpm-debug.log*
+
+# Build
+dist/
+
+# Editor
+.vscode/
+.DS_Store
